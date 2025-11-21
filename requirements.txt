@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-ollama
+chromadb
+sentence-transformers
+streamlit
+pypdf
+python-dotenv
+pillow
+pytesseract
+opencv-python
+numpy
+requests

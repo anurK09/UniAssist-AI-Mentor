@@ -1,0 +1,20 @@
+# Environment
+.vscode/
+.env
+.venv/
+
+# Vectorstore
+vectorstore/
+uploads/
+
+# Cache
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+# DB files
+*.sqlite3
+*.bin
+*.pkl
